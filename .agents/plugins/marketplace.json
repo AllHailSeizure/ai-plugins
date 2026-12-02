@@ -1,18 +1,4 @@
 {
   "name": "ai-plugins",
-  "plugins": [
-    {
-      "name": "synapse",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/AllHailSeizure/synapse.git",
-        "ref": "chore/archive-goal-oriented-development"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    }
-  ]
+  "plugins": []
 }
